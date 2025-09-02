@@ -5,6 +5,7 @@ import About from './components/About';
 import Header from './components/Header';
 import Contact from './components/Contact';
 import Technologies from './components/Technologies';
+import Footer from './components/Footer';
 function App() {
   return (
     <div className="App">
@@ -26,6 +27,7 @@ function App() {
     <Technologies/>
    <About/>
    <Contact/>
+   <Footer/>
     </div>
   );
 }

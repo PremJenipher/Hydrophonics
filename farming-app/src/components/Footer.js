@@ -1,9 +1,10 @@
 import React from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { Container, Row, Col } from 'react-bootstrap';
 const Footer = () => {
   return (
     <div>
-      <footer className="bg-dark text-light pt-4 pb-2">
+      < footer className="bg-success  text-light pt-4 pb-2">
       <div className="container">
         <div className="row">
 
@@ -17,10 +18,10 @@ const Footer = () => {
           <div className="col-md-4 mb-3">
             <h5>Quick Links</h5>
             <ul className="list-unstyled">
-              <li><a href="/about" className="text-light">About</a></li>
-              <li><a href="/projects" className="text-light">Projects</a></li>
-              <li><a href="/contact" className="text-light">Contact</a></li>
-              <li><a href="/faq" className="text-light">FAQ</a></li>
+              <li><a href="/Home" className="text-light">Home</a></li>
+              <li><a href="/About" className="text-light">About</a></li>
+              <li><a href="/Technologies" className="text-light">Technologies</a></li>
+              <li><a href="/Contact" className="text-light">Contact</a></li>
             </ul>
           </div>
 

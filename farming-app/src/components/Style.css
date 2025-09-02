@@ -59,13 +59,17 @@ button{
     color: rgb(38, 77, 38);
 }
 .Cardstyle{
-    float: left;
-  margin-right: 20px;
+ display: flux;
+ justify-content: flex-start;
+ align-items: ;
+ 
   text-align: center;
   background: linear-gradient(#C6D870,green);
+ 
   
  
 }
+
 .fee{
     
     color: rgb(49, 156, 106);
