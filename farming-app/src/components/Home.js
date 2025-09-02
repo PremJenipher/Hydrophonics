@@ -11,6 +11,7 @@ const Home = () => {
     
     
     <h2>Benifits</h2>
+    <Container>
     <center>
     <section >
     <div >
@@ -48,6 +49,7 @@ const Home = () => {
     </div>
 </section>
 </center>
+</Container>
     
     
     

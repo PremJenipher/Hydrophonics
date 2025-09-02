@@ -6,6 +6,7 @@ import Row from 'react-bootstrap/Row';
 import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 import './Style.css'
+import { Container } from 'react-bootstrap';
 
 
 
@@ -16,51 +17,45 @@ const Contact = () => {
       
     
     <h1>For contacting us</h1>
-    <p>While contacting our group will gives your full supporting.</p>
+    <Container>
+    <center>
+    <p>While contacting our group will gives your full supporting.</p></center>
+      
+      
       <Card className='Cardstyle'
       >
       
       <Card.Title>Fill this let us help you</Card.Title>
     
-    <form>
-      <fieldset>
-        <div>
-      <label for=" name">Enter name</label>
-      <input  type='text' id='name' name='name' style={{textAlign:'center'}} placeholder='Enter your name'></input>
-    </div>
-   
-    
-       <div>
-    <label for=" name"> Enter Email</label>
-    <input  type='text' id='name' name='name' style={{textAlign:'center'}} placeholder='@gmail.com'></input>
-  </div>
-  <div>
-    <label for=" no">Enter Number</label>
-    <input  type='tel' id='name' name='name' style={{textAlign:'center'}} placeholder='0000000000'></input>
-  </div>
-  <div>
-    <label for=" name"> Enter Address</label>
-    <input  type='text' id='name' name='name' style={{textAlign:'center'}} placeholder='Address'></input>
-   </div>
-   <div>
-      <label for='country'>country</label>
-      <select style={{textAlign:'center'}} id="country" name="country">
-      <option value='Tamil Nadu'>Tamil Nadu</option>
-      <option value='Kerala'>Kerala</option>
-      <option value='Karnadaka'>Karnadaka</option>
-      <option value='Andhra'>Andhra</option>
-      <option value='Delhi'>Delhi</option>
-      <option value='Madhya Pradesh'>Madhya Pradesh</option>
-      <option value='Others'>Others</option>
-      </select>
-      </div>
-      </fieldset>
-      <br></br>
-      <button>Submit</button>
+    <div className="container my-5">
+      <h2 className="text-center mb-4">🌿 Contact HydroFarm</h2>
+      <form onSubmit={handleSubmit} className="p-4 border rounded bg-light">
+        <div className="mb-3">
+          <label className="form-label">Name</label>
+          <input type="text" name="name" className="form-control" required onChange={handleChange} />
+        </div>
+        <div className="mb-3">
+          <label className="form-label">Email</label>
+          <input type="email" name="email" className="form-control" required onChange={handleChange} />
+        </div>
+        <div className="mb-3">
+          <label className="form-label">Subject</label>
+          <input type="text" name="subject" className="form-control" onChange={handleChange} />
+        </div>
+        <div className="mb-3">
+          <label className="form-label">Message</label>
+          <textarea name="message" rows="5" className="form-control" required onChange={handleChange}></textarea>
+        </div>
+        <button type="submit" className="btn btn-success w-100">Send Message</button>
       </form>
-      </Card>
-      <p>We’re passionate about transforming agriculture through sustainable hydroponics. Whether you're a curious grower, a potential partner, or someone looking to bring fresh, soil-free produce to your community, we’d love to hear from you. Reach out to us with your questions, ideas, or collaboration proposals—we’re here to support your journey into clean, efficient, and future-ready farming. Let’s cultivate innovation together.</p>
     </div>
+      
+      </Card>
+      </Container>
+      <p>We’re passionate about transforming agriculture through sustainable hydroponics. Whether you're a curious grower, a potential partner, or someone looking to bring fresh, soil-free produce to your community, we’d love to hear from you. Reach out to us with your questions, ideas, or collaboration proposals—we’re here to support your journey into clean, efficient, and future-ready farming. Let’s cultivate innovation together.</p>
+    
+    </div>
+    
   )
 }
 
